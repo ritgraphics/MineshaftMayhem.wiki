@@ -1,1 +1,1 @@
-Welcome to the Game wiki!
+Welcome to the Mineshaft Mayhem project wiki!
